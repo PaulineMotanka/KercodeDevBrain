@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1e61497c810368e8",
+            "id": "3f3be9cb840b16e3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GIT & GIT HUB/<>Git et GitHub_Fiche.md",
+                "file": "Boîte à outils JavaScript.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "<>Git et GitHub_Fiche"
+              "title": "Boîte à outils JavaScript"
             }
           }
         ]
@@ -69,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:algo",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -93,7 +93,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -203,12 +204,24 @@
       "templates:Insérer le modèle": false
     }
   },
-  "active": "1e61497c810368e8",
+  "active": "3f3be9cb840b16e3",
   "lastOpenFiles": [
-    "2026-11-27JS - les objets.md",
-    "ZZ_RESSOURCES/all RESSOURCES.md",
-    "2026-11-25 -TRE Hervé Basset.md",
+    "JS 20.11.2026.md",
+    "Boîte à outils JavaScript.md",
+    "file:/home/kerx02/Téléchargements/bo_te_outils_javascript_fiche_examen.md",
+    "GIT & GIT HUB/<>Git et GitHub_Fiche.md",
+    "**DWFS G°/Liste_Stages.pdf",
+    "ALGO ET JS/<JS>  Fonctions et return.md",
+    "ALGO ET JS/<JS> Fiche Mémo & Boîte à Outils JavaScript.md",
+    "ALGO ET JS/<JS>  Procédures et modèles de code.md",
+    "ALGO ET JS/<JS> consigne → outil → code.md",
+    "ALGO ET JS/<JS>  Comprendre et réviser.md",
+    "file:/home/kerx02/Téléchargements/Boîte à outils JavaScript.md",
     "**DWFS G°/PLANNING_DWFS_20260911-vTB (7).pdf",
+    "2026-11-27JS - les objets.md",
+    "2026-11-25 -TRE Hervé Basset.md",
+    "**DWFS G°/Webecom REFERENTIEL Dév Web 2022 V091122 (4).pdf",
+    "ZZ_RESSOURCES/all RESSOURCES.md",
     "UI & UX/cours_ux_ok.pdf",
     "UI & UX/cours_ui_ok.pdf",
     "Brief UrgenceVet.md",
@@ -219,12 +232,8 @@
     "UI & UX/5 brief_exo.pdf",
     "GIT & GIT HUB/GIT_les bases.pdf",
     "GIT & GIT HUB/Git_GitHub_part1.pdf",
-    "GIT & GIT HUB/<>Git et GitHub_Fiche.md",
     "GIT & GIT HUB/GIT_Commandes.md",
-    "**DWFS G°/Webecom REFERENTIEL Dév Web 2022 V091122 (4).pdf",
-    "**DWFS G°/Liste_Stages.pdf",
     "UI & UX/<> UI Design pour évaluation 11.12.2026.md",
-    "JS 20.11.2026.md",
     "Sans titre",
     "ALGO ET JS/<>Algo&JS_Boucles_Fiche.md",
     "ALGO ET JS/<> JS BASES.md",
@@ -233,14 +242,6 @@
     "ZZ_RESSOURCES/@Git & Github.md",
     "ZZ_RESSOURCES/@Expressions régulières (Regex).md",
     "CAHIER DES CHARGES/2026-11-12 CDC.md",
-    "2026-11-19 Ui & Ux.md",
-    "2026-11-19 - Brief Urgence vet.md",
-    "Sans titre.canvas",
-    "UI & UX/Sans titre.md",
-    "Urgence Vet projet.md",
-    "ALGO ET JS/<> Algo.md",
-    "ALGO ET JS/<>Algo&JS_Conditions_Fiche.md",
-    "file:/home/kerx02/Pauline/PROJETS/1_UrgenceVet_Exercice_complet.md",
-    "Trame de Soutenance Orale (5 minutes) Projet UrgenceVet.md"
+    "Sans titre.canvas"
   ]
 }
